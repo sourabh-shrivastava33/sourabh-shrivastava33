@@ -11,6 +11,7 @@ Backend / full-stack engineer working with Node.js, TypeScript, PostgreSQL and R
 
 | Project | What it is |
 |---------|------------|
+| [WhatsApp Broadcast](https://github.com/sourabh-shrivastava33/whatsapp-broadcast-pilot) | Multi-tenant broadcast platform with React, Node.js, BullMQ and PostgreSQL |
 | [Meeting transcript → tasks](https://github.com/sourabh-shrivastava33/meeting-to-structured-task-automation) | TypeScript API that extracts action items, decisions and risks with an LLM |
 | [DentWise](https://github.com/sourabh-shrivastava33/dentwise) | Dental booking app with an AI voice assistant |
 | [Sync Automations](https://github.com/sourabh-shrivastava33/sync_automation) | Next.js and Turborepo site and API, with CI |
